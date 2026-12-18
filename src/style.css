@@ -1,0 +1,9 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f2f5f7; color: #10232e; }
+header { background: #10232e; color: #f2f5f7; padding: 48px 24px; text-align: center; }
+h1 { margin: 0; font-size: 2.4rem; }
+.horario { color: #f2713f; margin: 8px 0 0; }
+main { max-width: 640px; margin: 32px auto; padding: 0 24px; }
+.menu { list-style: none; padding: 0; }
+.menu li { display: flex; justify-content: space-between; padding: 16px 0; border-bottom: 1px solid #c9d5db; font-size: 1.2rem; }
+footer { text-align: center; color: #41545f; padding: 24px; }

@@ -1,0 +1,28 @@
+import './style.css'
+
+// Para la demo: cambia un precio aquí, guarda y haz commit.
+const menu = [
+  { plato: 'Cazuela de vacuno', precio: 7900 },
+  { plato: 'Pastel de choclo', precio: 8500 },
+  { plato: 'Porotos granados', precio: 6900 },
+  { plato: 'Sopaipillas (6)', precio: 2500 },
+]
+
+const horario = 'Lunes a domingo, 12:00 a 22:00'
+const version = 'v1.0.0'
+
+const clp = (n) => n.toLocaleString('es-CL', { style: 'currency', currency: 'CLP' })
+
+document.querySelector('#app').innerHTML = `
+  <header>
+    <h1>Restaurante El Fogón</h1>
+    <p class="horario">${horario}</p>
+  </header>
+  <main>
+    <h2>Menú</h2>
+    <ul class="menu">
+      ${menu.map((m) => `<li><span>${m.plato}</span><span>${clp(m.precio)}</span></li>`).join('')}
+    </ul>
+  </main>
+  <footer>Versión ${version}</footer>
+`
