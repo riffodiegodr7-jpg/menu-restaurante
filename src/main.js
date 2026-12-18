@@ -2,14 +2,14 @@ import './style.css'
 
 // Para la demo: cambia un precio aquí, guarda y haz commit.
 const menu = [
-  { plato: 'Cazuela de vacuno', precio: 7900 },
+  { plato: 'Cazuela de vacuno', precio: 8900 },
   { plato: 'Pastel de choclo', precio: 8500 },
   { plato: 'Porotos granados', precio: 6900 },
   { plato: 'Sopaipillas (6)', precio: 2500 },
 ]
 
 const horario = 'Lunes a domingo, 12:00 a 22:00'
-const version = 'v1.0.0'
+const version = 'v1.1.0'
 
 const clp = (n) => n.toLocaleString('es-CL', { style: 'currency', currency: 'CLP' })
 
