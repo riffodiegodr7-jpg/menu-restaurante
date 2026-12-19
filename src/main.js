@@ -5,12 +5,12 @@ const menu = [
   { plato: 'Cazuela de vacuno', precio: 8900 },
   { plato: 'Pastel de choclo', precio: 8500 },
   { plato: 'Porotos granados', precio: 6900 },
-  { plato: 'Sopaipillas (6)', precio: 2500 },
+  { plato: 'Sopaipillas (6)', precio: 3000 },
   { plato: 'empanada de pino', precio: 3500 },
 ]
 
 const horario = 'Lunes a domingo, 12:00 a 23:00'
-const version = 'v1.3.0'
+const version = 'v1.3.1'
 
 const clp = (n) => n.toLocaleString('es-CL', { style: 'currency', currency: 'CLP' })
 
