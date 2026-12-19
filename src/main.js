@@ -8,8 +8,8 @@ const menu = [
   { plato: 'Sopaipillas (6)', precio: 2500 },
 ]
 
-const horario = 'Lunes a domingo, 12:00 a 22:00'
-const version = 'v1.1.0'
+const horario = 'Lunes a domingo, 12:00 a 23:00'
+const version = 'v1.2.0'
 
 const clp = (n) => n.toLocaleString('es-CL', { style: 'currency', currency: 'CLP' })
 
