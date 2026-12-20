@@ -4,7 +4,7 @@ import './style.css'
 const menu = [
   { plato: 'Cazuela de vacuno', precio: 8900 },
   { plato: 'completo', precio: 2000},
-  { plato: 'cazuela', precio: 4000},
+  { plato: 'cazuela', precio: 3500},
   { plato: 'pie de limon', precio: 3000},
   { plato: 'jugo natural', precio : 500},
   { plato: 'empanada de queso', precio: 2800},
@@ -18,7 +18,7 @@ const menu = [
 ]
 
 const horario = 'Lunes a domingo, 11:00 a 23:00'
-const version = 'v2.5.0'
+const version = 'v2.5.1'
 
 const clp = (n) => n.toLocaleString('es-CL', { style: 'currency', currency: 'CLP' })
 
