@@ -8,7 +8,7 @@ const menu = [
   { plato: 'jugo natural', precio : 500},
   { plato: 'empanada de queso', precio: 2800},
   { plato: 'spoaipillas pasadas', precio: 3500},
-  { plato: 'Pastel de choclo', precio: 9000 },
+  { plato: 'Pastel de choclo', precio: 2000 },
   { plato: 'Porotos granados', precio: 6900 },
   { plato: 'Sopaipillas (6)', precio: 3000 },
   { plato: 'empanada de pino', precio: 3500 },
@@ -16,7 +16,7 @@ const menu = [
 ]
 
 const horario = 'Lunes a domingo, 11:00 a 23:00'
-const version = 'v2.2.0'
+const version = 'v2.3.1'
 
 const clp = (n) => n.toLocaleString('es-CL', { style: 'currency', currency: 'CLP' })
 
