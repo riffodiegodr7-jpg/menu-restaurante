@@ -7,7 +7,8 @@ const menu = [
   { plato: 'ensalada', precio: 2000},
   { plato: 'cazuela', precio: 3500},
   { plato: 'kutten', precio: 2000},
-   { plato: 'chorrillana', precio: 2000},
+  { plato: 'lomo', precio: 7000},
+  { plato: 'chorrillana', precio: 2000},
   { plato: 'agua mineral', precio: 1000},
   { plato: 'empanada de pino', precio: 2500},
   { plato: 'pie de limon', precio: 3000},
@@ -25,7 +26,7 @@ const menu = [
 ]
 
 const horario = 'Lunes a domingo, 11:00 a 23:00'
-const version = 'v2.12.1'
+const version = 'v2.13.0'
 
 const clp = (n) => n.toLocaleString('es-CL', { style: 'currency', currency: 'CLP' })
 
